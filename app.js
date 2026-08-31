@@ -42,6 +42,14 @@ document.querySelectorAll("[data-pick]").forEach(function (a) {
   });
 });
 
+var wantCredit = document.getElementById("wantCredit");
+if (wantCredit) {
+  wantCredit.addEventListener("click", function () {
+    var c = document.querySelector('input[name="kredyt"]');
+    if (c) c.checked = true;
+  });
+}
+
 var video = document.getElementById("tourVideo");
 var playBtn = document.getElementById("playTour");
 if (video && playBtn) {
