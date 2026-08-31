@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Szkic — Bonum R · Wita Stwosza 49</title>
+  <meta name="robots" content="noindex, nofollow" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="sketch-bar">
+    Szkic projektu RICOM — nie jest to strona produkcyjna. Ceny i statusy przykładowe, do potwierdzenia w biurze.
+  </div>
+
+  <header class="top">
+    <div class="brand">
+      <span class="logo-mark" aria-hidden="true"></span>
+      <div>
+        <strong>Bonum R</strong>
+        <small>Bielsko-Biała · od 2007</small>
+      </div>
+    </div>
+    <a class="top-tel" href="tel:+48608439114">608 439 114</a>
+  </header>
+
+  <section class="hero">
+    <img src="img/budynek.jpg" alt="Budynek przy ul. Wita Stwosza 49" />
+    <div class="hero-copy">
+      <p class="eyebrow">Budynek oddany · 13 rodzin już tu mieszka</p>
+      <h1>Dwa lokale wykańczane pod klucz. Możesz oglądać, nie czekać na budowę.</h1>
+      <p class="lede">ul. Wita Stwosza 49, Bielsko-Biała. Pompa ciepła, fotowoltaika, podłogówka. Inwestycja obok już w budowie — jeśli te dwa się nie spiszą, zostawiasz się na listę.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#lokale">Zobacz 2 lokale</a>
+        <a class="btn btn-ghost" href="#umow">Umów oglądanie</a>
+      </div>
+    </div>
+  </section>
+
+  <main>
+    <section id="lokale" class="section">
+      <h2>Ostatnie dwa</h2>
+      <p class="section-lead">Na obecnej stronie widać ścianę „SPRZEDANY”. Tu od razu to, po co dzwonić.</p>
+      <div class="units">
+        <article class="unit">
+          <img src="img/rzut-a.jpg" alt="Rzut 2 pokoje, ok. 41 m²" />
+          <div class="unit-body">
+            <span class="pill">Pod klucz · 2 pokoje</span>
+            <h3>Lokal A · 41,38 m²</h3>
+            <ul>
+              <li>Parter · balkon</li>
+              <li>2 miejsca postojowe (w cenie pakietu do potwierdzenia)</li>
+              <li>Czynsz ok. 147 zł</li>
+            </ul>
+            <p class="price">od <strong>408 000 zł</strong> <span>brutto · ok. 9 860 zł/m²</span></p>
+            <a class="btn btn-primary btn-block" href="#umow">Chcę ten oglądać</a>
+          </div>
+        </article>
+        <article class="unit">
+          <img src="img/rzut-b.jpg" alt="Rzut kawalerka, ok. 31 m²" />
+          <div class="unit-body">
+            <span class="pill">Pod klucz · 1 pokój</span>
+            <h3>Lokal B · 30,58 m²</h3>
+            <ul>
+              <li>Parter · balkon</li>
+              <li>1 miejsce postojowe</li>
+              <li>Czynsz ok. 109 zł</li>
+            </ul>
+            <p class="price">od <strong>330 000 zł</strong> <span>brutto · cena obniżona</span></p>
+            <a class="btn btn-primary btn-block" href="#umow">Chcę ten oglądać</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section facts">
+      <h2>Dlaczego te, a nie dziura w ziemi</h2>
+      <div class="fact-grid">
+        <div>
+          <strong>Wprowadzasz się</strong>
+          <p>Pod klucz — nie urządzasz wylewek. To ma być na zdjęciu, nie w akapicie o fotowoltaice.</p>
+        </div>
+        <div>
+          <strong>Rachunki</strong>
+          <p>Pompa ciepła + PV + podłogówka. Bez gazu w bloku.</p>
+        </div>
+        <div>
+          <strong>15 sąsiadów</strong>
+          <p>Kameralny budynek, nie osiedle-moloch. 1600 m od centrum.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="n1" class="section waitlist">
+      <h2>Nie te dwa? Budowa obok już stoi.</h2>
+      <p>Kto spóźni się na Wita Stwosza 49, nie znika w Otodomie. Zostaje na liście kolejnej inwestycji — bez pośrednika w środku.</p>
+      <form id="wait" class="form" action="#" method="post">
+        <label>Imię i telefon
+          <input type="text" name="kontakt" required placeholder="Jan Kowalski, 600 000 000" />
+        </label>
+        <button type="submit" class="btn btn-primary">Zapisz mnie na inwestycję obok</button>
+      </form>
+    </section>
+
+    <section id="umow" class="section form-section">
+      <h2>Umów oglądanie</h2>
+      <p>W produkcji zgłoszenie idzie do Bonum R w 15 minut. Tu — tylko podgląd, nic nie wysyłamy.</p>
+      <form id="view" class="form" action="#" method="post">
+        <label>Który lokal
+          <select name="lokal">
+            <option>Lokal A · 41 m²</option>
+            <option>Lokal B · 31 m²</option>
+            <option>Nie wiem — chcę zobaczyć oba</option>
+          </select>
+        </label>
+        <label>Imię
+          <input type="text" name="imie" required />
+        </label>
+        <label>Telefon
+          <input type="tel" name="tel" required inputmode="tel" />
+        </label>
+        <button type="submit" class="btn btn-primary btn-block">Wyślij zgłoszenie</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <p>BONUM-R MIESZKANIA SP. Z O.O. · ul. Budowlanych 1, Bielsko-Biała<br />Szkic RICOM, sierpień 2026. Zdjęcia z bonum-r.pl.</p>
+  </footer>
+
+  <nav class="sticky" aria-label="Szybki kontakt">
+    <a href="tel:+48608439114">Zadzwoń</a>
+    <a class="sticky-main" href="#umow">Umów oglądanie</a>
+  </nav>
+
+  <div id="toast" hidden>To szkic. W prawdziwej stronie to zgłoszenie poszłoby do biura.</div>
+  <script src="app.js"></script>
+</body>
+</html>
