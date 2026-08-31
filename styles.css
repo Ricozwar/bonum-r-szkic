@@ -179,8 +179,9 @@ h3 { font-size: 1.55rem; }
 .proof strong {
   display: block;
   font-family: "Cormorant Garamond", Georgia, serif;
-  font-size: 2rem;
+  font-size: 1.85rem;
   color: var(--gold-2);
+  text-transform: none;
 }
 .proof span { font-size: 13px; color: #b7b0a4; }
 
