@@ -5,126 +5,311 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Szkic — Bonum R · Wita Stwosza 49</title>
   <meta name="robots" content="noindex, nofollow" />
+  <meta name="description" content="Ostatnie dwa lokale pod klucz przy ul. Wita Stwosza 49 w Bielsku-Białej. Umów oglądanie." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
   <div class="sketch-bar">
-    Szkic projektu RICOM — nie jest to strona produkcyjna. Ceny i statusy przykładowe, do potwierdzenia w biurze.
+    Szkic RICOM — nie strona produkcyjna. Ceny, statusy i film przykładowe. Docelowo spacer kręcony w lokalach z Wita Stwosza 49.
   </div>
 
   <header class="top">
-    <div class="brand">
-      <span class="logo-mark" aria-hidden="true"></span>
+    <a class="brand" href="#top">
+      <img src="img/logo.png" alt="Bonum R" />
       <div>
         <strong>Bonum R</strong>
         <small>Bielsko-Biała · od 2007</small>
       </div>
-    </div>
+    </a>
+    <nav class="top-nav" aria-label="Sekcje">
+      <a href="#lokale">Lokale</a>
+      <a href="#spacer">Spacer</a>
+      <a href="#galeria">Galeria</a>
+      <a href="#umow">Umów</a>
+    </nav>
     <a class="top-tel" href="tel:+48608439114">608 439 114</a>
   </header>
 
-  <section class="hero">
-    <img src="img/budynek.jpg" alt="Budynek przy ul. Wita Stwosza 49" />
+  <section class="hero" id="top">
+    <div class="hero-slides" aria-hidden="true">
+      <img class="is-on" src="img/budynek.jpg" alt="" />
+      <img src="img/salon.jpg" alt="" />
+      <img src="img/kuchnia.jpg" alt="" />
+    </div>
+    <div class="hero-veil"></div>
     <div class="hero-copy">
-      <p class="eyebrow">Budynek oddany · 13 rodzin już tu mieszka</p>
-      <h1>Dwa lokale wykańczane pod klucz. Możesz oglądać, nie czekać na budowę.</h1>
-      <p class="lede">ul. Wita Stwosza 49, Bielsko-Biała. Pompa ciepła, fotowoltaika, podłogówka. Inwestycja obok już w budowie — jeśli te dwa się nie spiszą, zostawiasz się na listę.</p>
+      <p class="eyebrow">Budynek oddany · 13 rodzin już tu mieszka · zostały 2</p>
+      <h1>Dwa lokale pod klucz.<br />Możesz wejść, nie czekać na budowę.</h1>
+      <p class="lede">ul. Wita Stwosza 49, Bielsko-Biała. Pompa ciepła, fotowoltaika, podłogówka. Wykończenie ma być na filmie i zdjęciu — nie w akapicie o technologii.</p>
       <div class="hero-actions">
-        <a class="btn btn-primary" href="#lokale">Zobacz 2 lokale</a>
-        <a class="btn btn-ghost" href="#umow">Umów oglądanie</a>
+        <a class="btn btn-primary" href="#umow">Umów oglądanie</a>
+        <a class="btn btn-ghost" href="#spacer">Obejrzyj spacer</a>
+        <a class="btn btn-text" href="tel:+48608439114">Zadzwoń 608 439 114</a>
       </div>
+      <ul class="hero-pills">
+        <li>Od <strong>330 000 zł</strong></li>
+        <li>2 lokale · pod klucz</li>
+        <li>Następny budynek już w budowie</li>
+      </ul>
     </div>
   </section>
 
+  <div class="proof">
+    <div>
+      <strong>15</strong>
+      <span>lokali w budynku</span>
+    </div>
+    <div>
+      <strong>13</strong>
+      <span>już zamieszkanych</span>
+    </div>
+    <div>
+      <strong>2</strong>
+      <span>ostatnie, pod klucz</span>
+    </div>
+    <div>
+      <strong>N+1</strong>
+      <span>inwestycja obok w budowie</span>
+    </div>
+  </div>
+
   <main>
     <section id="lokale" class="section">
-      <h2>Ostatnie dwa</h2>
-      <p class="section-lead">Na obecnej stronie widać ścianę „SPRZEDANY”. Tu od razu to, po co dzwonić.</p>
+      <div class="section-head">
+        <p class="eyebrow">Oferta, po którą dzwonić</p>
+        <h2>Ostatnie dwa. Reszta to ściana „sprzedany”.</h2>
+        <p class="section-lead">Na obecnej stronie gubisz się w 15 rzutach. Tu od razu lokale, które jeszcze można oglądać — i przycisk, który ma zadzwonić, nie pobrać PDF.</p>
+      </div>
       <div class="units">
-        <article class="unit">
-          <img src="img/rzut-a.jpg" alt="Rzut 2 pokoje, ok. 41 m²" />
+        <article class="unit" data-unit="a">
+          <div class="unit-media">
+            <img class="unit-photo is-on" src="img/salon.jpg" alt="Przykładowy salon, standard pod klucz" data-shot="salon" />
+            <img class="unit-photo" src="img/kuchnia.jpg" alt="Przykładowa kuchnia" data-shot="kuchnia" />
+            <img class="unit-photo" src="img/balkon.jpg" alt="Przykładowy balkon" data-shot="balkon" />
+            <img class="unit-photo" src="img/rzut-a.jpg" alt="Rzut lokalu A, 41,38 m²" data-shot="rzut" />
+            <span class="ph-badge">Wizualizacja standardu pod klucz — przykładowa</span>
+            <div class="unit-thumbs" role="tablist" aria-label="Zdjęcia lokalu A">
+              <button type="button" class="is-on" data-shot="salon" aria-label="Salon">Salon</button>
+              <button type="button" data-shot="kuchnia" aria-label="Kuchnia">Kuchnia</button>
+              <button type="button" data-shot="balkon" aria-label="Balkon">Balkon</button>
+              <button type="button" data-shot="rzut" aria-label="Rzut">Rzut</button>
+            </div>
+          </div>
           <div class="unit-body">
-            <span class="pill">Pod klucz · 2 pokoje</span>
+            <span class="pill">Pod klucz · 2 pokoje · parter</span>
             <h3>Lokal A · 41,38 m²</h3>
+            <p class="unit-why">Salon z aneksem, sypialnia, balkon. Dla pary albo kogoś, kto chce wejść i mieszkać — nie projektować wylewek.</p>
             <ul>
-              <li>Parter · balkon</li>
-              <li>2 miejsca postojowe (w cenie pakietu do potwierdzenia)</li>
+              <li>Balkon · 2 miejsca postojowe</li>
               <li>Czynsz ok. 147 zł</li>
+              <li>Ok. 9 860 zł/m²</li>
             </ul>
-            <p class="price">od <strong>408 000 zł</strong> <span>brutto · ok. 9 860 zł/m²</span></p>
-            <a class="btn btn-primary btn-block" href="#umow">Chcę ten oglądać</a>
+            <p class="price">od <strong>408 000 zł</strong> <span>brutto · do potwierdzenia w biurze</span></p>
+            <div class="unit-cta">
+              <a class="btn btn-primary btn-block" href="#umow" data-pick="a">Chcę ten oglądać</a>
+              <a class="btn btn-ghost btn-block" href="tel:+48608439114">Zadzwoń w sprawie A</a>
+            </div>
           </div>
         </article>
-        <article class="unit">
-          <img src="img/rzut-b.jpg" alt="Rzut kawalerka, ok. 31 m²" />
+
+        <article class="unit" data-unit="b">
+          <div class="unit-media">
+            <img class="unit-photo is-on" src="img/sypialnia.jpg" alt="Przykładowa kawalerka, standard pod klucz" data-shot="salon" />
+            <img class="unit-photo" src="img/lazienka.jpg" alt="Przykładowa łazienka" data-shot="kuchnia" />
+            <img class="unit-photo" src="img/balkon.jpg" alt="Przykładowy balkon" data-shot="balkon" />
+            <img class="unit-photo" src="img/rzut-b.jpg" alt="Rzut lokalu B, 30,58 m²" data-shot="rzut" />
+            <span class="ph-badge">Wizualizacja standardu pod klucz — przykładowa</span>
+            <div class="unit-thumbs" role="tablist" aria-label="Zdjęcia lokalu B">
+              <button type="button" class="is-on" data-shot="salon">Wnętrze</button>
+              <button type="button" data-shot="kuchnia">Łazienka</button>
+              <button type="button" data-shot="balkon">Balkon</button>
+              <button type="button" data-shot="rzut">Rzut</button>
+            </div>
+          </div>
           <div class="unit-body">
-            <span class="pill">Pod klucz · 1 pokój</span>
+            <span class="pill">Pod klucz · 1 pokój · parter</span>
             <h3>Lokal B · 30,58 m²</h3>
+            <p class="unit-why">Kawalerka z balkonem. Cena obniżona — to ma być pierwszy telefon, nie ostatni slajd katalogu.</p>
             <ul>
-              <li>Parter · balkon</li>
-              <li>1 miejsce postojowe</li>
+              <li>Balkon · 1 miejsce postojowe</li>
               <li>Czynsz ok. 109 zł</li>
+              <li>Cena obniżona</li>
             </ul>
-            <p class="price">od <strong>330 000 zł</strong> <span>brutto · cena obniżona</span></p>
-            <a class="btn btn-primary btn-block" href="#umow">Chcę ten oglądać</a>
+            <p class="price">od <strong>330 000 zł</strong> <span>brutto · do potwierdzenia w biurze</span></p>
+            <div class="unit-cta">
+              <a class="btn btn-primary btn-block" href="#umow" data-pick="b">Chcę ten oglądać</a>
+              <a class="btn btn-ghost btn-block" href="tel:+48608439114">Zadzwoń w sprawie B</a>
+            </div>
           </div>
         </article>
       </div>
     </section>
 
-    <section class="section facts">
-      <h2>Dlaczego te, a nie dziura w ziemi</h2>
-      <div class="fact-grid">
-        <div>
-          <strong>Wprowadzasz się</strong>
-          <p>Pod klucz — nie urządzasz wylewek. To ma być na zdjęciu, nie w akapicie o fotowoltaice.</p>
+    <section id="spacer" class="tour">
+      <div class="tour-copy">
+        <p class="eyebrow">Tak chcemy to robić docelowo</p>
+        <h2>Spacer po mieszkaniu. Nie PDF z rzutem.</h2>
+        <p>Poniżej przykładowy pokaz wnętrza — taki film kręcimy z gotowych lokali na Wita Stwosza 49. Klient ogląda 40 sekund, potem umawia się na żywo albo odpada. Bez obietnic, bez ściany tekstu.</p>
+        <ul class="tour-list">
+          <li>Docelowo: nagranie z konkretnego lokalu A i B, pod klucz</li>
+          <li>Na stronie: odtwarzasz tu, nie na YouTube obok reklamy</li>
+          <li>Na żywo: 20 minut w mieszkaniu, nie w biurze na Budowlanych</li>
+        </ul>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#umow">Umów oglądanie na żywo</a>
+          <a class="btn btn-ghost" href="#galeria">Więcej zdjęć</a>
         </div>
-        <div>
-          <strong>Rachunki</strong>
-          <p>Pompa ciepła + PV + podłogówka. Bez gazu w bloku.</p>
-        </div>
-        <div>
-          <strong>15 sąsiadów</strong>
-          <p>Kameralny budynek, nie osiedle-moloch. 1600 m od centrum.</p>
-        </div>
+      </div>
+      <div class="tour-frame">
+        <video id="tourVideo" poster="img/spacer-poster.jpg" playsinline preload="metadata" controls>
+          <source src="video/spacer.mp4" type="video/mp4" />
+        </video>
+        <button type="button" class="play-hit" id="playTour" aria-label="Odtwórz przykładowy spacer">
+          <span class="play-circle">▶</span>
+          <span>Obejrzyj przykładowy pokaz mieszkania</span>
+        </button>
+        <span class="ph-badge ph-badge-dark">Film przykładowy (stock) · docelowo spacer z Wita Stwosza 49</span>
+      </div>
+    </section>
+
+    <section id="galeria" class="section gallery-sec">
+      <div class="section-head">
+        <p class="eyebrow">Zdjęcia sprzedają. Tekst o PV — nie.</p>
+        <h2>Budynek, wnętrze, realizacje.</h2>
+        <p class="section-lead">Wizualizacja inwestycji, przykładowy standard pod klucz i zdjęcia z oddanych budynków Bonum R. Kliknij — powiększa się.</p>
+      </div>
+      <div class="gallery">
+        <button type="button" class="gal-item gal-wide" data-full="img/budynek.jpg">
+          <img src="img/budynek.jpg" alt="Wizualizacja Wita Stwosza 49" />
+          <span>Wita Stwosza 49 · wizualizacja</span>
+        </button>
+        <button type="button" class="gal-item" data-full="img/nowa.jpg">
+          <img src="img/nowa.jpg" alt="Tablica Wita Stwosza 49 na elewacji" />
+          <span>Budynek oddany</span>
+        </button>
+        <button type="button" class="gal-item" data-full="img/salon.jpg">
+          <img src="img/salon.jpg" alt="Przykładowy salon pod klucz" />
+          <span class="ph">Placeholder · salon</span>
+        </button>
+        <button type="button" class="gal-item" data-full="img/kuchnia.jpg">
+          <img src="img/kuchnia.jpg" alt="Przykładowa kuchnia" />
+          <span class="ph">Placeholder · kuchnia</span>
+        </button>
+        <button type="button" class="gal-item" data-full="img/sypialnia.jpg">
+          <img src="img/sypialnia.jpg" alt="Przykładowa sypialnia" />
+          <span class="ph">Placeholder · sypialnia</span>
+        </button>
+        <button type="button" class="gal-item" data-full="img/lazienka.jpg">
+          <img src="img/lazienka.jpg" alt="Przykładowa łazienka" />
+          <span class="ph">Placeholder · łazienka</span>
+        </button>
+        <button type="button" class="gal-item" data-full="img/balkon.jpg">
+          <img src="img/balkon.jpg" alt="Przykładowy balkon" />
+          <span class="ph">Placeholder · balkon</span>
+        </button>
+        <button type="button" class="gal-item" data-full="img/galeria-b.jpg">
+          <img src="img/galeria-b.jpg" alt="Zrealizowany budynek Bonum R" />
+          <span>Tak budujemy · zdjęcie z realizacji</span>
+        </button>
+        <button type="button" class="gal-item" data-full="img/wejscie.jpg">
+          <img src="img/wejscie.jpg" alt="Zrealizowana inwestycja Bonum R nocą" />
+          <span>Realizacja nocą · Majakowskiego</span>
+        </button>
+        <button type="button" class="gal-item" data-full="img/galeria-4.jpg">
+          <img src="img/galeria-4.jpg" alt="Zrealizowana inwestycja Majakowskiego 29" />
+          <span>Majakowskiego 29 · oddane</span>
+        </button>
+      </div>
+      <div class="center-cta">
+        <a class="btn btn-primary" href="#umow">Chcę zobaczyć lokale na żywo</a>
+      </div>
+    </section>
+
+    <section class="why">
+      <div class="why-copy">
+        <p class="eyebrow">Dlaczego te, a nie dziura w ziemi</p>
+        <h2>Wprowadzasz się. Nie urządzasz budowy.</h2>
+        <p>Kameralny budynek, 1600 m od centrum, bez gazu w bloku. To ma być oferta dla kogoś, kto porównuje Otodom wieczorem i może przyjechać jutro.</p>
+        <a class="btn btn-primary" href="#umow">Zarezerwuj termin</a>
+      </div>
+      <div class="why-grid">
+        <figure>
+          <img src="img/salon.jpg" alt="" />
+          <figcaption><strong>Pod klucz</strong>Meble, podłoga, światło. Na zdjęciu, nie w obietnicy.</figcaption>
+        </figure>
+        <figure>
+          <img src="img/nowa.jpg" alt="" />
+          <figcaption><strong>Budynek stoi</strong>Pozwolenie na użytkowanie wydane. 13 rodzin już mieszka.</figcaption>
+        </figure>
+        <figure>
+          <img src="img/balkon.jpg" alt="" />
+          <figcaption><strong>Rachunki</strong>Pompa ciepła + PV + podłogówka. Bez kotłowni gazowej.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="cta-band">
+      <div>
+        <p class="eyebrow">Dwa lokale. Potem lista na budowę obok.</p>
+        <h2>Nie oglądasz — ktoś inny wejdzie z walizką.</h2>
+      </div>
+      <div class="cta-band-actions">
+        <a class="btn btn-light" href="#umow">Umów oglądanie</a>
+        <a class="btn btn-ghost-light" href="tel:+48608439114">608 439 114</a>
       </div>
     </section>
 
     <section id="n1" class="section waitlist">
-      <h2>Nie te dwa? Budowa obok już stoi.</h2>
-      <p>Kto spóźni się na Wita Stwosza 49, nie znika w Otodomie. Zostaje na liście kolejnej inwestycji — bez pośrednika w środku.</p>
-      <form id="wait" class="form" action="#" method="post">
-        <label>Imię i telefon
-          <input type="text" name="kontakt" required placeholder="Jan Kowalski, 600 000 000" />
-        </label>
-        <button type="submit" class="btn btn-primary">Zapisz mnie na inwestycję obok</button>
-      </form>
+      <div class="wait-grid">
+        <div>
+          <p class="eyebrow">Jeśli te dwa się nie spiszą</p>
+          <h2>Budowa obok już stoi. Zostaw numer.</h2>
+          <p>Kto spóźni się na Wita Stwosza 49, nie znika w Otodomie. Zostaje na liście kolejnej inwestycji — bez pośrednika w środku.</p>
+        </div>
+        <form id="wait" class="form" action="#" method="post">
+          <label>Imię i telefon
+            <input type="text" name="kontakt" required placeholder="Anna Nowak, 600 000 000" autocomplete="tel" />
+          </label>
+          <button type="submit" class="btn btn-primary btn-block">Zapisz mnie na inwestycję obok</button>
+        </form>
+      </div>
     </section>
 
-    <section id="umow" class="section form-section">
-      <h2>Umów oglądanie</h2>
-      <p>W produkcji zgłoszenie idzie do Bonum R w 15 minut. Tu — tylko podgląd, nic nie wysyłamy.</p>
-      <form id="view" class="form" action="#" method="post">
-        <label>Który lokal
-          <select name="lokal">
-            <option>Lokal A · 41 m²</option>
-            <option>Lokal B · 31 m²</option>
-            <option>Nie wiem — chcę zobaczyć oba</option>
-          </select>
-        </label>
-        <label>Imię
-          <input type="text" name="imie" required />
-        </label>
-        <label>Telefon
-          <input type="tel" name="tel" required inputmode="tel" />
-        </label>
-        <button type="submit" class="btn btn-primary btn-block">Wyślij zgłoszenie</button>
-      </form>
+    <section id="umow" class="form-section">
+      <div class="form-visual" aria-hidden="true">
+        <img src="img/kuchnia.jpg" alt="" />
+        <p>W produkcji zgłoszenie idzie do Bonum R w 15 minut. Numer testowy — osobny, mierzalny.</p>
+      </div>
+      <div class="form-pane">
+        <p class="eyebrow">Krok, którego nie ma na starej stronie</p>
+        <h2>Umów oglądanie</h2>
+        <p class="section-lead">Wybierz lokal, zostaw telefon. Tu nic nie wysyłamy — to szkic. Na żywej stronie to jest pierwszy lead.</p>
+        <form id="view" class="form" action="#" method="post">
+          <label>Który lokal
+            <select name="lokal" id="lokalSelect">
+              <option value="a">Lokal A · 41 m² · pod klucz</option>
+              <option value="b">Lokal B · 31 m² · pod klucz</option>
+              <option value="oba">Nie wiem — chcę zobaczyć oba</option>
+            </select>
+          </label>
+          <label>Imię
+            <input type="text" name="imie" required autocomplete="given-name" />
+          </label>
+          <label>Telefon
+            <input type="tel" name="tel" required inputmode="tel" autocomplete="tel" placeholder="600 000 000" />
+          </label>
+          <button type="submit" class="btn btn-primary btn-block">Wyślij zgłoszenie — oddzwonimy</button>
+          <a class="btn btn-ghost btn-block" href="tel:+48608439114">Wolę zadzwonić sam · 608 439 114</a>
+        </form>
+      </div>
     </section>
   </main>
 
   <footer class="foot">
-    <p>BONUM-R MIESZKANIA SP. Z O.O. · ul. Budowlanych 1, Bielsko-Biała<br />Szkic RICOM, sierpień 2026. Zdjęcia z bonum-r.pl.</p>
+    <p><strong>BONUM-R MIESZKANIA SP. Z O.O.</strong><br />ul. Budowlanych 1, 43-300 Bielsko-Biała<br />Szkic RICOM, sierpień 2026. Zdjęcia budynku z bonum-r.pl. Wnętrza i film — placeholdery / stock, do podmiany nagraniem z lokali.</p>
   </footer>
 
   <nav class="sticky" aria-label="Szybki kontakt">
@@ -132,7 +317,11 @@
     <a class="sticky-main" href="#umow">Umów oglądanie</a>
   </nav>
 
-  <div id="toast" hidden>To szkic. W prawdziwej stronie to zgłoszenie poszłoby do biura.</div>
+  <div id="lightbox" class="lightbox" hidden>
+    <button type="button" class="lightbox-close" aria-label="Zamknij">×</button>
+    <img alt="" />
+  </div>
+  <div id="toast" hidden>To szkic. W prawdziwej stronie to zgłoszenie poszłoby do biura w 15 minut.</div>
   <script src="app.js"></script>
 </body>
 </html>
